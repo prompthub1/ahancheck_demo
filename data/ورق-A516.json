@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-A516/",
-  "scraped_attt": "2026-11-30T09:27:59.604Z",
+  "scraped_attt": "2026-11-30T09:57:42.451Z",
   "headersss": [
     "استاندارد",
     "ضخامت",
@@ -102,13 +102,41 @@
         "update_labelll": "|"
       },
       "col_0": "Gr 70",
-      "col_1": "15",
+      "col_1": "10",
       "sizeee": "6000*1500",
       "col_3": "فولاد مبارکه",
       "col_4": "برش خورده",
       "col_5": "بنگاه تهران",
-      "price_strrr": "181,800",
-      "price_nummm": 181800
+      "price_strrr": "183,640",
+      "price_nummm": 183640
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "بنگاه تهران",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/9 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "sizeee": "",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "بنگاه تهران",
+        "update_labelll": "|"
+      },
+      "col_0": "Gr 70",
+      "col_1": "15",
+      "sizeee": "1500",
+      "col_3": "فولاد مبارکه",
+      "col_4": "رول",
+      "col_5": "بنگاه تهران",
+      "price_strrr": "179,050",
+      "price_nummm": 179050
     },
     {
       "group_infooo": {
@@ -127,51 +155,23 @@
     {
       "group_infooo": {
         "category_nameee": "بنگاه تهران",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "Gr 70",
-      "col_1": "10",
+      "col_1": "15",
       "sizeee": "6000*1500",
       "col_3": "فولاد مبارکه",
       "col_4": "برش خورده",
       "col_5": "بنگاه تهران",
-      "price_strrr": "183,640",
-      "price_nummm": 183640
+      "price_strrr": "181,800",
+      "price_nummm": 181800
     },
     {
       "group_infooo": {
         "category_nameee": "بنگاه تهران",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/8 نمودار نوسانات : +2.3%",
-      "col_1": "",
-      "sizeee": "",
-      "col_3": "",
-      "col_4": "",
-      "col_5": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "بنگاه تهران",
-        "update_labelll": "امروز"
-      },
-      "col_0": "Gr 70",
-      "col_1": "15",
-      "sizeee": "1500",
-      "col_3": "فولاد مبارکه",
-      "col_4": "رول",
-      "col_5": "بنگاه تهران",
-      "price_strrr": "178,130",
-      "price_nummm": 178130
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "بنگاه تهران",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/8 نمودار نوسانات : +4.5%",
+      "col_0": "آخرین بروز رسانی : 1405/9/9 نمودار نوسانات : +0.5%",
       "col_1": "",
       "sizeee": "",
       "col_3": "",
