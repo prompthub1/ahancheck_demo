@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-مسی/",
-  "scraped_attt": "2026-12-02T16:27:07.305Z",
+  "scraped_attt": "2026-12-02T16:57:08.881Z",
   "headersss": [
     "ضخامت",
     "سایز",
@@ -213,30 +213,6 @@
       "col_3": "شیت",
       "price_strrr": "4,231,820",
       "price_nummm": 4231820
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "بنگاه تهران",
-        "update_labelll": "|"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/11 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "بنگاه تهران",
-        "update_labelll": "|"
-      },
-      "col_0": "1.25",
-      "sizeee": "660*2000",
-      "col_2": "باهنر",
-      "col_3": "شیت",
-      "price_strrr": "2,940,000",
-      "price_nummm": 2940000
     },
     {
       "group_infooo": {
@@ -482,6 +458,30 @@
       "group_infooo": {
         "category_nameee": "بنگاه تهران",
         "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/11 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "بنگاه تهران",
+        "update_labelll": "امروز"
+      },
+      "col_0": "1.25",
+      "sizeee": "660*2000",
+      "col_2": "باهنر",
+      "col_3": "شیت",
+      "price_strrr": "2,940,000",
+      "price_nummm": 2940000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "بنگاه تهران",
+        "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/11 نمودار نوسانات : +0.0%",
       "sizeee": "",
