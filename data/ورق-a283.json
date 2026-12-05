@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-a283/",
-  "scraped_attt": "2026-12-05T20:27:44.196Z",
+  "scraped_attt": "2026-12-05T20:57:40.362Z",
   "headersss": [
     "گرید",
     "ضخامت",
@@ -200,34 +200,6 @@
         "update_labelll": "|"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/14 نمودار نوسانات : -5.1%",
-      "col_1": "",
-      "sizeee": "",
-      "col_3": "",
-      "col_4": "",
-      "col_5": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "10",
-        "update_labelll": "|"
-      },
-      "col_0": "Gr C",
-      "col_1": "10",
-      "sizeee": "2000*6000",
-      "col_3": "اکسین اهواز",
-      "col_4": "فابریک",
-      "col_5": "بنگاه تهران",
-      "price_strrr": "173,540",
-      "price_nummm": 173540
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "10",
-        "update_labelll": "|"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/14 نمودار نوسانات : -5.0%",
       "col_1": "",
       "sizeee": "",
       "col_3": "",
@@ -844,6 +816,34 @@
         "update_labelll": "|"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/14 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "sizeee": "",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "10",
+        "update_labelll": "امروز"
+      },
+      "col_0": "Gr C",
+      "col_1": "10",
+      "sizeee": "2000*6000",
+      "col_3": "اکسین اهواز",
+      "col_4": "فابریک",
+      "col_5": "بنگاه تهران",
+      "price_strrr": "173,540",
+      "price_nummm": 173540
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "10",
+        "update_labelll": "امروز"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/14 نمودار نوسانات : -5.0%",
       "col_1": "",
       "sizeee": "",
       "col_3": "",
