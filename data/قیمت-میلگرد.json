@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/%D9%85%DB%8C%D9%84%DA%AF%D8%B1%D8%AF/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%DB%8C%D9%84%DA%AF%D8%B1%D8%AF/",
-  "scraped_attt": "2026-12-06T20:56:13.799Z",
+  "scraped_attt": "2026-12-06T21:26:14.621Z",
   "headersss": [
     "سایز",
     "استاندارد",
@@ -224,28 +224,6 @@
         "update_labelll": "|"
       },
       "sizeee": "آخرین بروز رسانی : 1405/9/15 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نورد گرم سمنان",
-        "update_labelll": "|"
-      },
-      "sizeee": "8",
-      "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "120,000",
-      "price_nummm": 120000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نورد گرم سمنان",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/15 نمودار نوسانات : -0.8%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -4316,6 +4294,28 @@
         "update_labelll": "امروز"
       },
       "sizeee": "آخرین بروز رسانی : 1405/9/15 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نورد گرم سمنان",
+        "update_labelll": "امروز"
+      },
+      "sizeee": "8",
+      "col_1": "A3",
+      "col_2": "کارخانه",
+      "price_strrr": "120,000",
+      "price_nummm": 120000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نورد گرم سمنان",
+        "update_labelll": "امروز"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/15 نمودار نوسانات : -0.8%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
