@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/%D9%86%D8%A8%D8%B4%DB%8C-%D9%88-%D9%86%D8%A7%D9%88%D8%AF%D8%A7%D9%86%DB%8C/%D9%86%D8%A8%D8%B4%DB%8C/",
-  "scraped_attt": "2026-12-12T10:56:37.700Z",
+  "scraped_attt": "2026-12-12T11:26:46.472Z",
   "headersss": [
     "سایز",
     "ضخامت",
@@ -1706,32 +1706,6 @@
         "category_nameee": "زنجان",
         "update_labelll": "|"
       },
-      "sizeee": "50*50",
-      "col_1": "4",
-      "col_2": "6 متری",
-      "unittt": "کیلوگرم",
-      "col_4": "کارخانه",
-      "price_strrr": "120,360",
-      "price_nummm": 120360
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "زنجان",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/21 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "unittt": "",
-      "col_4": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "زنجان",
-        "update_labelll": "|"
-      },
       "sizeee": "60*60",
       "col_1": "6",
       "col_2": "6 متری",
@@ -1765,6 +1739,32 @@
       "col_4": "کارخانه",
       "price_strrr": "120,400",
       "price_nummm": 120400
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "زنجان",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/21 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "unittt": "",
+      "col_4": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "زنجان",
+        "update_labelll": "|"
+      },
+      "sizeee": "50*50",
+      "col_1": "4",
+      "col_2": "6 متری",
+      "unittt": "کیلوگرم",
+      "col_4": "کارخانه",
+      "price_strrr": "120,360",
+      "price_nummm": 120360
     },
     {
       "group_infooo": {
