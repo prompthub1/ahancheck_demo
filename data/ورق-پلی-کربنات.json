@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-پلی-کربنات/",
-  "scraped_attt": "2026-12-14T18:58:20.810Z",
+  "scraped_attt": "2026-12-14T19:28:09.758Z",
   "headersss": [
     "سایز",
     "ضخامت(mm)",
@@ -69,30 +69,6 @@
       "unittt": "عدد",
       "price_strrr": "26,711,000",
       "price_nummm": 26711000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "دو جداره",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/23 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "دو جداره",
-        "update_labelll": "|"
-      },
-      "sizeee": "6*2.10",
-      "col_1": "8",
-      "col_2": "16 کیلو",
-      "unittt": "عدد",
-      "price_strrr": "30,540,000",
-      "price_nummm": 30540000
     },
     {
       "group_infooo": {
@@ -602,6 +578,30 @@
       "group_infooo": {
         "category_nameee": "ذوزنقه",
         "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/23 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "دو جداره",
+        "update_labelll": "امروز"
+      },
+      "sizeee": "6*2.10",
+      "col_1": "8",
+      "col_2": "16 کیلو",
+      "unittt": "عدد",
+      "price_strrr": "30,540,000",
+      "price_nummm": 30540000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "دو جداره",
+        "update_labelll": "امروز"
       },
       "sizeee": "آخرین بروز رسانی : 1405/9/23 نمودار نوسانات : +0.0%",
       "col_1": "",
