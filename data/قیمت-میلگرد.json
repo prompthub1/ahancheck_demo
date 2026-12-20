@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/%D9%85%DB%8C%D9%84%DA%AF%D8%B1%D8%AF/%D9%82%DB%8C%D9%85%D8%AA-%D9%85%DB%8C%D9%84%DA%AF%D8%B1%D8%AF/",
-  "scraped_attt": "2026-12-20T08:26:12.381Z",
+  "scraped_attt": "2026-12-20T08:56:18.248Z",
   "headersss": [
     "سایز",
     "استاندارد",
@@ -676,28 +676,6 @@
       },
       "sizeee": "12",
       "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "112,270",
-      "price_nummm": 112270
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نیشابور",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نیشابور",
-        "update_labelll": "|"
-      },
-      "sizeee": "12",
-      "col_1": "A3",
       "col_2": "بنگاه تهران",
       "price_strrr": "116,910",
       "price_nummm": 116910
@@ -718,6 +696,28 @@
         "category_nameee": "نیشابور",
         "update_labelll": "|"
       },
+      "sizeee": "12",
+      "col_1": "A3",
+      "col_2": "کارخانه",
+      "price_strrr": "112,270",
+      "price_nummm": 112270
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نیشابور",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نیشابور",
+        "update_labelll": "|"
+      },
       "sizeee": "14",
       "col_1": "A3",
       "col_2": "بنگاه تهران",
@@ -764,9 +764,9 @@
       },
       "sizeee": "16",
       "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "108,180",
-      "price_nummm": 108180
+      "col_2": "بنگاه تهران",
+      "price_strrr": "110,000",
+      "price_nummm": 110000
     },
     {
       "group_infooo": {
@@ -786,9 +786,9 @@
       },
       "sizeee": "16",
       "col_1": "A3",
-      "col_2": "بنگاه تهران",
-      "price_strrr": "110,000",
-      "price_nummm": 110000
+      "col_2": "کارخانه",
+      "price_strrr": "108,180",
+      "price_nummm": 108180
     },
     {
       "group_infooo": {
@@ -852,9 +852,9 @@
       },
       "sizeee": "20",
       "col_1": "A3",
-      "col_2": "بنگاه تهران",
-      "price_strrr": "110,000",
-      "price_nummm": 110000
+      "col_2": "کارخانه",
+      "price_strrr": "108,180",
+      "price_nummm": 108180
     },
     {
       "group_infooo": {
@@ -874,9 +874,9 @@
       },
       "sizeee": "20",
       "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "108,180",
-      "price_nummm": 108180
+      "col_2": "بنگاه تهران",
+      "price_strrr": "110,000",
+      "price_nummm": 110000
     },
     {
       "group_infooo": {
@@ -1009,28 +1009,6 @@
       "col_2": "بنگاه تهران",
       "price_strrr": "110,270",
       "price_nummm": 110270
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نیشابور",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "نیشابور",
-        "update_labelll": "|"
-      },
-      "sizeee": "32",
-      "col_1": "A3",
-      "col_2": "بنگاه تهران",
-      "price_strrr": "109,360",
-      "price_nummm": 109360
     },
     {
       "group_infooo": {
@@ -1053,6 +1031,28 @@
       "col_2": "کارخانه",
       "price_strrr": "110,450",
       "price_nummm": 110450
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نیشابور",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "نیشابور",
+        "update_labelll": "|"
+      },
+      "sizeee": "32",
+      "col_1": "A3",
+      "col_2": "بنگاه تهران",
+      "price_strrr": "109,360",
+      "price_nummm": 109360
     },
     {
       "group_infooo": {
@@ -1093,10 +1093,10 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A2",
+      "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "119,640",
-      "price_nummm": 119640
+      "price_strrr": "121,000",
+      "price_nummm": 121000
     },
     {
       "group_infooo": {
@@ -1115,10 +1115,10 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A3",
+      "col_1": "A2",
       "col_2": "کارخانه",
-      "price_strrr": "121,000",
-      "price_nummm": 121000
+      "price_strrr": "119,640",
+      "price_nummm": 119640
     },
     {
       "group_infooo": {
@@ -1313,7 +1313,7 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A3",
+      "col_1": "A2",
       "col_2": "کارخانه",
       "price_strrr": "107,730",
       "price_nummm": 107730
@@ -1335,7 +1335,7 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A2",
+      "col_1": "A3",
       "col_2": "کارخانه",
       "price_strrr": "107,730",
       "price_nummm": 107730
@@ -1402,9 +1402,9 @@
       },
       "sizeee": "14",
       "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "106,360",
-      "price_nummm": 106360
+      "col_2": "بنگاه تهران",
+      "price_strrr": "108,180",
+      "price_nummm": 108180
     },
     {
       "group_infooo": {
@@ -1424,28 +1424,6 @@
       },
       "sizeee": "14",
       "col_1": "A3",
-      "col_2": "بنگاه تهران",
-      "price_strrr": "108,180",
-      "price_nummm": 108180
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "امیرکبیر",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "امیرکبیر",
-        "update_labelll": "|"
-      },
-      "sizeee": "16",
-      "col_1": "A3",
       "col_2": "کارخانه",
       "price_strrr": "106,360",
       "price_nummm": 106360
@@ -1488,7 +1466,7 @@
         "category_nameee": "امیرکبیر",
         "update_labelll": "|"
       },
-      "sizeee": "18",
+      "sizeee": "16",
       "col_1": "A3",
       "col_2": "کارخانه",
       "price_strrr": "106,360",
@@ -1532,7 +1510,7 @@
         "category_nameee": "امیرکبیر",
         "update_labelll": "|"
       },
-      "sizeee": "20",
+      "sizeee": "18",
       "col_1": "A3",
       "col_2": "کارخانه",
       "price_strrr": "106,360",
@@ -1576,6 +1554,28 @@
         "category_nameee": "امیرکبیر",
         "update_labelll": "|"
       },
+      "sizeee": "20",
+      "col_1": "A3",
+      "col_2": "کارخانه",
+      "price_strrr": "106,360",
+      "price_nummm": 106360
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "امیرکبیر",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "امیرکبیر",
+        "update_labelll": "|"
+      },
       "sizeee": "22",
       "col_1": "A3",
       "col_2": "بنگاه تهران",
@@ -1599,28 +1599,6 @@
         "update_labelll": "|"
       },
       "sizeee": "22",
-      "col_1": "A3",
-      "col_2": "کارخانه",
-      "price_strrr": "106,360",
-      "price_nummm": 106360
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "امیرکبیر",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "امیرکبیر",
-        "update_labelll": "|"
-      },
-      "sizeee": "25",
       "col_1": "A3",
       "col_2": "کارخانه",
       "price_strrr": "106,360",
@@ -1647,6 +1625,28 @@
       "col_2": "بنگاه تهران",
       "price_strrr": "108,270",
       "price_nummm": 108270
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "امیرکبیر",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "امیرکبیر",
+        "update_labelll": "|"
+      },
+      "sizeee": "25",
+      "col_1": "A3",
+      "col_2": "کارخانه",
+      "price_strrr": "106,360",
+      "price_nummm": 106360
     },
     {
       "group_infooo": {
@@ -3867,15 +3867,15 @@
       "sizeee": "12",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "111,820",
-      "price_nummm": 111820
+      "price_strrr": "121,500",
+      "price_nummm": 121500
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +10.9%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -3889,15 +3889,15 @@
       "sizeee": "14",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -3911,15 +3911,15 @@
       "sizeee": "16",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -3933,15 +3933,15 @@
       "sizeee": "18",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -3955,15 +3955,15 @@
       "sizeee": "20",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -3977,8 +3977,8 @@
       "sizeee": "22",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
@@ -3999,15 +3999,15 @@
       "sizeee": "25",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -4021,15 +4021,15 @@
       "sizeee": "28",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,090",
-      "price_nummm": 109090
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.2%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -4043,15 +4043,15 @@
       "sizeee": "32",
       "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "109,360",
-      "price_nummm": 109360
+      "price_strrr": "119,900",
+      "price_nummm": 119900
     },
     {
       "group_infooo": {
         "category_nameee": "قائم",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +0.0%",
+      "sizeee": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : +12.0%",
       "col_1": "",
       "col_2": "",
       "price_strrr": "",
@@ -5823,10 +5823,10 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A2",
+      "col_1": "A3",
       "col_2": "کارخانه",
-      "price_strrr": "121,820",
-      "price_nummm": 121820
+      "price_strrr": "123,180",
+      "price_nummm": 123180
     },
     {
       "group_infooo": {
@@ -5845,10 +5845,10 @@
         "update_labelll": "|"
       },
       "sizeee": "10",
-      "col_1": "A3",
+      "col_1": "A2",
       "col_2": "کارخانه",
-      "price_strrr": "123,180",
-      "price_nummm": 123180
+      "price_strrr": "121,820",
+      "price_nummm": 121820
     },
     {
       "group_infooo": {
