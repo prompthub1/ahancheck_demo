@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-کرکره/",
-  "scraped_attt": "2026-12-21T20:27:33.542Z",
+  "scraped_attt": "2026-12-21T20:57:40.311Z",
   "headersss": [
     "ضخامت",
     "عرض",
@@ -13,7 +13,7 @@
     {
       "group_infooo": {
         "category_nameee": "تاراز",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "0.5",
       "col_1": "1250",
@@ -25,7 +25,7 @@
     {
       "group_infooo": {
         "category_nameee": "تاراز",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "col_1": "",
@@ -37,7 +37,7 @@
     {
       "group_infooo": {
         "category_nameee": "شهرکرد",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "0.5",
       "col_1": "1250",
@@ -49,7 +49,7 @@
     {
       "group_infooo": {
         "category_nameee": "شهرکرد",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "col_1": "",
@@ -61,7 +61,7 @@
     {
       "group_infooo": {
         "category_nameee": "کاشان",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "0.5",
       "col_1": "1250",
@@ -73,7 +73,7 @@
     {
       "group_infooo": {
         "category_nameee": "کاشان",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "col_1": "",
@@ -85,7 +85,7 @@
     {
       "group_infooo": {
         "category_nameee": "هفت الماس",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "0.5",
       "col_1": "1250",
@@ -97,55 +97,7 @@
     {
       "group_infooo": {
         "category_nameee": "هفت الماس",
-        "update_labelll": "|"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "روی اندود",
-        "update_labelll": "|"
-      },
-      "col_0": "0.5",
-      "col_1": "1250",
-      "col_2": "بنگاه تهران",
-      "unittt": "کیلوگرم",
-      "price_strrr": "245,180",
-      "price_nummm": 245180
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "روی اندود",
-        "update_labelll": "|"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "دشتستان",
-        "update_labelll": "|"
-      },
-      "col_0": "0.5",
-      "col_1": "1250",
-      "col_2": "بنگاه تهران",
-      "unittt": "کیلوگرم",
-      "price_strrr": "245,090",
-      "price_nummm": 245090
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "دشتستان",
-        "update_labelll": "|"
+        "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "col_1": "",
@@ -217,6 +169,54 @@
     {
       "group_infooo": {
         "category_nameee": "هفت الماس",
+        "update_labelll": "امروز"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "روی اندود",
+        "update_labelll": "امروز"
+      },
+      "col_0": "0.5",
+      "col_1": "1250",
+      "col_2": "بنگاه تهران",
+      "unittt": "کیلوگرم",
+      "price_strrr": "245,180",
+      "price_nummm": 245180
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "روی اندود",
+        "update_labelll": "امروز"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "دشتستان",
+        "update_labelll": "امروز"
+      },
+      "col_0": "0.5",
+      "col_1": "1250",
+      "col_2": "بنگاه تهران",
+      "unittt": "کیلوگرم",
+      "price_strrr": "245,090",
+      "price_nummm": 245090
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "دشتستان",
         "update_labelll": "امروز"
       },
       "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
