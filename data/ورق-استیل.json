@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-استیل/",
-  "scraped_attt": "2026-12-21T10:26:51.368Z",
+  "scraped_attt": "2026-12-21T10:56:56.671Z",
   "headersss": [
     "ضخامت",
     "ابعاد",
@@ -14,36 +14,10 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
-      "sizeee": "1250",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,260,000",
-      "price_nummm": 1260000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "1500*3000",
+      "sizeee": "1250*2500",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -53,9 +27,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -66,7 +40,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1000",
@@ -79,9 +53,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -92,10 +66,36 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
-      "sizeee": "1250*2500",
+      "sizeee": "1250",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,260,000",
+      "price_nummm": 1260000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "1500*3000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -105,9 +105,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -118,7 +118,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1000*2000",
@@ -131,9 +131,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -144,7 +144,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1500",
@@ -157,9 +157,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -170,111 +170,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.25",
-      "sizeee": "1250",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,305,000",
-      "price_nummm": 1305000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.25",
-      "sizeee": "1000",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,272,600",
-      "price_nummm": 1272600
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.25",
-      "sizeee": "1250*2500",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,272,600",
-      "price_nummm": 1272600
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.25",
-      "sizeee": "1000*2000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,272,600",
-      "price_nummm": 1272600
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.25",
       "sizeee": "1500*3000",
@@ -287,9 +183,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -300,22 +196,74 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "1.5",
+      "col_0": "1.25",
+      "sizeee": "1000",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,272,600",
+      "price_nummm": 1272600
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "1.25",
+      "sizeee": "1250",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,305,000",
+      "price_nummm": 1305000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "1.25",
       "sizeee": "1000*2000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,170,000",
-      "price_nummm": 1170000
+      "price_strrr": "1,272,600",
+      "price_nummm": 1272600
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -326,22 +274,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "1.5",
-      "sizeee": "1500*3000",
+      "col_0": "1.25",
+      "sizeee": "1250*2500",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,170,000",
-      "price_nummm": 1170000
+      "price_strrr": "1,272,600",
+      "price_nummm": 1272600
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -352,7 +300,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1500*6000",
@@ -365,9 +313,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -378,33 +326,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.5",
-      "sizeee": "1250",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1000",
@@ -417,9 +339,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -430,10 +352,36 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "2",
-      "sizeee": "1500",
+      "col_0": "1.5",
+      "sizeee": "1250",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "1.5",
+      "sizeee": "1500*3000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -443,9 +391,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -456,9 +404,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "2",
+      "col_0": "1.5",
       "sizeee": "1000*2000",
       "col_2": "304L",
       "col_3": "شیت",
@@ -469,9 +417,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -482,7 +430,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1500*3000",
@@ -495,9 +443,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -508,7 +456,59 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "2",
+      "sizeee": "1000",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "2",
+      "sizeee": "1000*2000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,000",
+      "price_nummm": 1170000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1250*2500",
@@ -521,9 +521,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -534,38 +534,12 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2",
-      "sizeee": "1000",
+      "sizeee": "1500",
       "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "2.5",
-      "sizeee": "1000",
-      "col_2": "304L",
-      "col_3": "رول",
+      "col_3": "شیت",
       "unittt": "کیلوگرم",
       "price_strrr": "1,170,000",
       "price_nummm": 1170000
@@ -573,9 +547,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -586,7 +560,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2.5",
       "sizeee": "1500*6000",
@@ -599,9 +573,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -612,7 +586,85 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "2.5",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "2.5",
+      "sizeee": "1000*2000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "2.5",
+      "sizeee": "1250*2500",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "2.5",
       "sizeee": "1250",
@@ -625,9 +677,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -638,116 +690,12 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2.5",
-      "sizeee": "1000*2000",
+      "sizeee": "1000",
       "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "2.5",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "2.5",
-      "sizeee": "1250*2500",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1000*2000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,174,950",
-      "price_nummm": 1174950
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1500",
-      "col_2": "304L",
-      "col_3": "شیت",
+      "col_3": "رول",
       "unittt": "کیلوگرم",
       "price_strrr": "1,170,000",
       "price_nummm": 1170000
@@ -755,9 +703,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -768,59 +716,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1250*2500",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,174,950",
-      "price_nummm": 1174950
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,170,220",
-      "price_nummm": 1170220
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1500*6000",
@@ -833,9 +729,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -846,7 +742,59 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1250*2500",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,174,950",
+      "price_nummm": 1174950
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,220",
+      "price_nummm": 1170220
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1250",
@@ -859,9 +807,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -872,7 +820,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1000",
@@ -885,9 +833,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -898,48 +846,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "4",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,170,220",
-      "price_nummm": 1170220
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "4",
+      "col_0": "3",
       "sizeee": "1000*2000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,125,450",
-      "price_nummm": 1125450
+      "price_strrr": "1,174,950",
+      "price_nummm": 1174950
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -950,74 +872,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "4",
-      "sizeee": "1000",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,170,000",
-      "price_nummm": 1170000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "4",
-      "sizeee": "1500*6000",
+      "col_0": "3",
+      "sizeee": "1500",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,170,220",
-      "price_nummm": 1170220
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "4",
-      "sizeee": "1500",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
       "price_strrr": "1,170,000",
       "price_nummm": 1170000
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1028,7 +898,33 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1250",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "4",
       "sizeee": "1250*2500",
@@ -1041,9 +937,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1054,22 +950,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "4",
-      "sizeee": "1250",
+      "sizeee": "1500",
       "col_2": "304L",
       "col_3": "رول",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
+      "price_strrr": "1,170,000",
+      "price_nummm": 1170000
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1080,7 +976,241 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,220",
+      "price_nummm": 1170220
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1000*2000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,125,450",
+      "price_nummm": 1125450
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1000",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,000",
+      "price_nummm": 1170000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1500*6000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,220",
+      "price_nummm": 1170220
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,177,380",
+      "price_nummm": 1177380
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
+      "sizeee": "1500",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,172,610",
+      "price_nummm": 1172610
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
+      "sizeee": "1500*6000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,177,380",
+      "price_nummm": 1177380
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
+      "sizeee": "1000",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,172,610",
+      "price_nummm": 1172610
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
+      "sizeee": "1000*2000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,450",
+      "price_nummm": 1170450
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "5",
       "sizeee": "1250",
@@ -1093,9 +1223,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1106,137 +1236,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1000*2000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,170,450",
-      "price_nummm": 1170450
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,177,380",
-      "price_nummm": 1177380
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1000",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,172,610",
-      "price_nummm": 1172610
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1500",
-      "col_2": "304L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,172,610",
-      "price_nummm": 1172610
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1500*6000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,177,380",
-      "price_nummm": 1177380
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1250",
@@ -1249,9 +1249,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1262,111 +1262,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1500*6000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,165,730",
-      "price_nummm": 1165730
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1000*2000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,170,450",
-      "price_nummm": 1170450
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1500*6000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,165,730",
-      "price_nummm": 1165730
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,177,380",
-      "price_nummm": 1177380
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1000",
@@ -1379,9 +1275,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1392,7 +1288,85 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,177,380",
+      "price_nummm": 1177380
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1500*6000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,165,730",
+      "price_nummm": 1165730
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1500*6000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,165,730",
+      "price_nummm": 1165730
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1250*2500",
@@ -1405,9 +1379,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1418,7 +1392,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1500",
@@ -1431,9 +1405,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1444,7 +1418,85 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1000*2000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,170,450",
+      "price_nummm": 1170450
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "8",
+      "sizeee": "1500",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,172,610",
+      "price_nummm": 1172610
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "8",
+      "sizeee": "1000",
+      "col_2": "304L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,172,610",
+      "price_nummm": 1172610
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1000*2000",
@@ -1457,9 +1509,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1470,10 +1522,10 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
-      "sizeee": "1500*6000",
+      "sizeee": "1500*3000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -1483,9 +1535,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1496,7 +1548,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1250",
@@ -1509,9 +1561,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1522,10 +1574,10 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
-      "sizeee": "1500*3000",
+      "sizeee": "1500*6000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -1535,9 +1587,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1548,22 +1600,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "8",
-      "sizeee": "1500",
+      "col_0": "10",
+      "sizeee": "1250*2500",
       "col_2": "304L",
-      "col_3": "رول",
+      "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,172,610",
-      "price_nummm": 1172610
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1574,22 +1626,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "8",
-      "sizeee": "1000",
+      "col_0": "10",
+      "sizeee": "1500*3000",
       "col_2": "304L",
-      "col_3": "رول",
+      "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,172,610",
-      "price_nummm": 1172610
+      "price_strrr": "1,181,700",
+      "price_nummm": 1181700
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1600,7 +1652,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1250",
@@ -1613,9 +1665,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1626,7 +1678,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1000*2000",
@@ -1639,9 +1691,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1652,33 +1704,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "10",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1500*6000",
@@ -1691,9 +1717,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1704,59 +1730,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "10",
-      "sizeee": "1250*2500",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,181,700",
-      "price_nummm": 1181700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "12",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,260,000",
-      "price_nummm": 1260000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "12",
       "sizeee": "1500*6000",
@@ -1769,9 +1743,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1782,7 +1756,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "12",
       "sizeee": "1000*2000",
@@ -1795,9 +1769,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1808,22 +1782,22 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "15",
+      "col_0": "12",
       "sizeee": "1500*3000",
       "col_2": "304L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "1,305,000",
-      "price_nummm": 1305000
+      "price_strrr": "1,260,000",
+      "price_nummm": 1260000
     },
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1834,7 +1808,7 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "15",
       "sizeee": "1000*2000",
@@ -1847,9 +1821,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1860,7 +1834,33 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "15",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,305,000",
+      "price_nummm": 1305000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "15",
       "sizeee": "1500*6000",
@@ -1873,9 +1873,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1886,7 +1886,33 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "20",
+      "sizeee": "1500*3000",
+      "col_2": "304L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "1,272,600",
+      "price_nummm": 1272600
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "304L",
+        "update_labelll": "|"
       },
       "col_0": "20",
       "sizeee": "1500*6000",
@@ -1899,35 +1925,9 @@
     {
       "group_infooo": {
         "category_nameee": "304L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "20",
-      "sizeee": "1500*3000",
-      "col_2": "304L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "1,272,600",
-      "price_nummm": 1272600
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "304L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -1938,59 +1938,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "1000",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,250,000",
-      "price_nummm": 2250000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "1500",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,205,000",
-      "price_nummm": 2205000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1250*2500",
@@ -2003,9 +1951,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2016,33 +1964,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "1000*2000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,272,500",
-      "price_nummm": 2272500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1250",
@@ -2055,9 +1977,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2068,7 +1990,85 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "1500",
+      "col_2": "316L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,205,000",
+      "price_nummm": 2205000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "1000*2000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,272,500",
+      "price_nummm": 2272500
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "1000",
+      "col_2": "316L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,250,000",
+      "price_nummm": 2250000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1000",
@@ -2081,9 +2081,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2094,85 +2094,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.5",
-      "sizeee": "1250*2500",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,272,500",
-      "price_nummm": 2272500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.5",
-      "sizeee": "1500*3000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,272,500",
-      "price_nummm": 2272500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.5",
-      "sizeee": "1500*3000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,272,500",
-      "price_nummm": 2272500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1000*2000",
@@ -2185,9 +2107,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2198,22 +2120,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "2",
+      "col_0": "1.5",
       "sizeee": "1500*3000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,340,000",
-      "price_nummm": 2340000
+      "price_strrr": "2,272,500",
+      "price_nummm": 2272500
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2224,7 +2146,59 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "1.5",
+      "sizeee": "1250*2500",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,272,500",
+      "price_nummm": 2272500
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "1.5",
+      "sizeee": "1500*3000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,272,500",
+      "price_nummm": 2272500
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1000*2000",
@@ -2237,9 +2211,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2250,33 +2224,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "2",
-      "sizeee": "1250*2500",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,227,050",
-      "price_nummm": 2227050
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1250",
@@ -2289,9 +2237,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2302,22 +2250,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "2.5",
-      "sizeee": "1000",
+      "col_0": "2",
+      "sizeee": "1500*3000",
       "col_2": "316L",
-      "col_3": "رول",
+      "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,160,000",
-      "price_nummm": 2160000
+      "price_strrr": "2,340,000",
+      "price_nummm": 2340000
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2328,7 +2276,33 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "2",
+      "sizeee": "1250*2500",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,227,050",
+      "price_nummm": 2227050
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "2.5",
       "sizeee": "1000*2000",
@@ -2341,9 +2315,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2354,7 +2328,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2.5",
       "sizeee": "1500*3000",
@@ -2367,9 +2341,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2380,22 +2354,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "3",
-      "sizeee": "1250*2500",
+      "col_0": "2.5",
+      "sizeee": "1000",
       "col_2": "316L",
-      "col_3": "شیت",
+      "col_3": "رول",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,295,000",
-      "price_nummm": 2295000
+      "price_strrr": "2,160,000",
+      "price_nummm": 2160000
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2406,33 +2380,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1500*3000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,079,000",
-      "price_nummm": 2079000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1000*2000",
@@ -2445,9 +2393,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2458,7 +2406,59 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1500*6000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,099,790",
+      "price_nummm": 2099790
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1500",
+      "col_2": "316L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,090,700",
+      "price_nummm": 2090700
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1000",
@@ -2471,9 +2471,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2484,61 +2484,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
-      "sizeee": "1500*6000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,099,790",
-      "price_nummm": 2099790
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1500",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,090,700",
-      "price_nummm": 2090700
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "4",
       "sizeee": "1500*3000",
       "col_2": "316L",
       "col_3": "شیت",
@@ -2549,9 +2497,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2562,7 +2510,85 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1250*2500",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,295,000",
+      "price_nummm": 2295000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1500*6000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,099,790",
+      "price_nummm": 2099790
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "4",
+      "sizeee": "1250*2500",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,295,000",
+      "price_nummm": 2295000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "4",
       "sizeee": "1000*2000",
@@ -2575,9 +2601,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2588,9 +2614,35 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "4",
+      "sizeee": "1500*3000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,079,000",
+      "price_nummm": 2079000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "5",
       "sizeee": "1250*2500",
       "col_2": "316L",
       "col_3": "شیت",
@@ -2601,9 +2653,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2614,10 +2666,10 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "4",
-      "sizeee": "1500*6000",
+      "col_0": "5",
+      "sizeee": "1500*3000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
@@ -2627,9 +2679,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2640,7 +2692,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
       "sizeee": "1500",
@@ -2653,9 +2705,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2666,22 +2718,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
-      "sizeee": "1250*2500",
+      "sizeee": "1000*2000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,295,000",
-      "price_nummm": 2295000
+      "price_strrr": "2,317,950",
+      "price_nummm": 2317950
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2692,33 +2744,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1500*6000",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,115,000",
-      "price_nummm": 2115000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
       "sizeee": "1250",
@@ -2731,9 +2757,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2744,116 +2770,12 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
-      "sizeee": "1500*3000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,099,790",
-      "price_nummm": 2099790
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "5",
-      "sizeee": "1000*2000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,317,950",
-      "price_nummm": 2317950
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1250*2500",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,295,000",
-      "price_nummm": 2295000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1250",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,295,000",
-      "price_nummm": 2295000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
       "sizeee": "1500*6000",
       "col_2": "316L",
-      "col_3": "شیت",
+      "col_3": "رول",
       "unittt": "کیلوگرم",
       "price_strrr": "2,115,000",
       "price_nummm": 2115000
@@ -2861,9 +2783,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2874,7 +2796,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1000",
@@ -2887,9 +2809,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2900,59 +2822,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1000*2000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,317,950",
-      "price_nummm": 2317950
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "6",
-      "sizeee": "1500*3000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,136,150",
-      "price_nummm": 2136150
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1500",
@@ -2965,9 +2835,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -2978,7 +2848,137 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1000*2000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,317,950",
+      "price_nummm": 2317950
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1500*3000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,136,150",
+      "price_nummm": 2136150
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1500*6000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,115,000",
+      "price_nummm": 2115000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1250*2500",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,295,000",
+      "price_nummm": 2295000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "6",
+      "sizeee": "1250",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,295,000",
+      "price_nummm": 2295000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1500*6000",
@@ -2991,9 +2991,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3004,33 +3004,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "8",
-      "sizeee": "1000*2000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,340,000",
-      "price_nummm": 2340000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1250*2500",
@@ -3043,9 +3017,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3056,7 +3030,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1500*3000",
@@ -3069,9 +3043,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3082,22 +3056,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "10",
-      "sizeee": "1500*3000",
+      "col_0": "8",
+      "sizeee": "1000*2000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,205,000",
-      "price_nummm": 2205000
+      "price_strrr": "2,340,000",
+      "price_nummm": 2340000
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3108,7 +3082,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1000*2000",
@@ -3121,9 +3095,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3134,33 +3108,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "10",
-      "sizeee": "1000",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,205,000",
-      "price_nummm": 2205000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1500*6000",
@@ -3173,9 +3121,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3186,7 +3134,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1500",
@@ -3199,9 +3147,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3212,48 +3160,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "12",
-      "sizeee": "1500",
-      "col_2": "316L",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,115,000",
-      "price_nummm": 2115000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "12",
+      "col_0": "10",
       "sizeee": "1500*3000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,272,500",
-      "price_nummm": 2272500
+      "price_strrr": "2,205,000",
+      "price_nummm": 2205000
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3264,7 +3186,33 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "10",
+      "sizeee": "1000",
+      "col_2": "316L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,205,000",
+      "price_nummm": 2205000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "12",
       "sizeee": "1500*6000",
@@ -3277,9 +3225,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3290,22 +3238,22 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "15",
+      "col_0": "12",
       "sizeee": "1500*3000",
       "col_2": "316L",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "2,169,000",
-      "price_nummm": 2169000
+      "price_strrr": "2,272,500",
+      "price_nummm": 2272500
     },
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3316,7 +3264,33 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "12",
+      "sizeee": "1500",
+      "col_2": "316L",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,115,000",
+      "price_nummm": 2115000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "15",
       "sizeee": "1000*2000",
@@ -3329,9 +3303,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3342,7 +3316,33 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "15",
+      "sizeee": "1500*3000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,169,000",
+      "price_nummm": 2169000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
       },
       "col_0": "15",
       "sizeee": "1500*6000",
@@ -3355,9 +3355,9 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3368,33 +3368,7 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "20",
-      "sizeee": "1500*6000",
-      "col_2": "316L",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "2,214,000",
-      "price_nummm": 2214000
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "20",
       "sizeee": "1000*2000",
@@ -3407,9 +3381,35 @@
     {
       "group_infooo": {
         "category_nameee": "316L",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "20",
+      "sizeee": "1500*6000",
+      "col_2": "316L",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "2,214,000",
+      "price_nummm": 2214000
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "316L",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3420,7 +3420,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1250*2500",
@@ -3433,9 +3433,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3446,7 +3446,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1500*3000",
@@ -3459,9 +3459,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3472,7 +3472,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1000*2000",
@@ -3485,9 +3485,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3498,7 +3498,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
       "sizeee": "1000*2000",
@@ -3511,9 +3511,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3524,7 +3524,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "5",
       "sizeee": "1500*6000",
@@ -3537,9 +3537,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3550,7 +3550,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "6",
       "sizeee": "1500*6000",
@@ -3563,9 +3563,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3576,7 +3576,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "8",
       "sizeee": "1500*6000",
@@ -3589,9 +3589,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3602,7 +3602,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "10",
       "sizeee": "1500*6000",
@@ -3615,9 +3615,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3628,7 +3628,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "12",
       "sizeee": "1500*6000",
@@ -3641,9 +3641,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3654,7 +3654,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "14",
       "sizeee": "1500*6000",
@@ -3667,9 +3667,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3680,7 +3680,7 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "20",
       "sizeee": "1500*6000",
@@ -3693,9 +3693,9 @@
     {
       "group_infooo": {
         "category_nameee": "321",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3706,189 +3706,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.6",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "928,450",
-      "price_nummm": 928450
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.4",
-      "sizeee": "عرض 1250",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "926,730",
-      "price_nummm": 926730
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.5",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "927,500",
-      "price_nummm": 927500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.3",
-      "sizeee": "عرض 1250",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "926,730",
-      "price_nummm": 926730
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.8",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "928,450",
-      "price_nummm": 928450
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "عرض 1250",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "929,310",
-      "price_nummm": 929310
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "927,210",
-      "price_nummm": 927210
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.8",
       "sizeee": "عرض 1250",
@@ -3901,9 +3719,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3914,35 +3732,61 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.5",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "926,730",
+      "price_nummm": 926730
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "0.6",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "926,640",
+      "price_nummm": 926640
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "1.5",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "927,780",
-      "price_nummm": 927780
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.2",
       "sizeee": "عرض 1250",
       "col_2": "430",
       "col_3": "رول",
@@ -3953,9 +3797,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -3966,74 +3810,22 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.3",
-      "sizeee": "عرض 1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "927,500",
-      "price_nummm": 927500
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.7",
-      "sizeee": "عرض 1250",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "926,640",
-      "price_nummm": 926640
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.6",
-      "sizeee": "عرض 1250",
+      "sizeee": "عرض 1000",
       "col_2": "430",
       "col_3": "رول",
       "unittt": "کیلوگرم",
-      "price_strrr": "926,640",
-      "price_nummm": 926640
+      "price_strrr": "928,450",
+      "price_nummm": 928450
     },
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4044,33 +3836,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.5",
-      "sizeee": "عرض 1250",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "926,730",
-      "price_nummm": 926730
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "عرض 1250",
@@ -4083,9 +3849,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4096,7 +3862,59 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "929,310",
+      "price_nummm": 929310
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "0.3",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "926,730",
+      "price_nummm": 926730
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "1.2",
       "sizeee": "عرض 1000",
@@ -4109,9 +3927,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4122,9 +3940,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "1.5",
+      "col_0": "0.4",
       "sizeee": "عرض 1250",
       "col_2": "430",
       "col_3": "رول",
@@ -4135,9 +3953,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/28 نمودار نوسانات : +0.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4148,22 +3966,126 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.8",
+      "sizeee": "عرض 1000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "928,450",
+      "price_nummm": 928450
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "1.5",
+      "sizeee": "عرض 1000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "927,780",
+      "price_nummm": 927780
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "0.5",
+      "sizeee": "عرض 1000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "927,500",
+      "price_nummm": 927500
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "عرض 1000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "927,210",
+      "price_nummm": 927210
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.3",
-      "sizeee": "1250*2500",
+      "sizeee": "عرض 1000",
       "col_2": "430",
-      "col_3": "شیت",
+      "col_3": "رول",
       "unittt": "کیلوگرم",
-      "price_strrr": "918,640",
-      "price_nummm": 918640
+      "price_strrr": "927,500",
+      "price_nummm": 927500
     },
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4174,7 +4096,59 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "1.2",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "926,730",
+      "price_nummm": 926730
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "0.7",
+      "sizeee": "عرض 1250",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "926,640",
+      "price_nummm": 926640
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.3",
       "sizeee": "1000*2000",
@@ -4187,9 +4161,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4200,7 +4174,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.3",
+      "sizeee": "1250*2500",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "918,640",
+      "price_nummm": 918640
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.4",
       "sizeee": "1250*2500",
@@ -4213,9 +4213,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4226,7 +4226,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.4",
+      "sizeee": "1000*2000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "924,120",
+      "price_nummm": 924120
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.4",
       "sizeee": "1000",
@@ -4239,9 +4265,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4252,59 +4278,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.4",
-      "sizeee": "1000*2000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "924,120",
-      "price_nummm": 924120
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.5",
-      "sizeee": "1250*2500",
-      "col_2": "430",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "918,640",
-      "price_nummm": 918640
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.5",
       "sizeee": "1250",
@@ -4317,9 +4291,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4330,7 +4304,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.5",
       "sizeee": "1000*2000",
@@ -4343,9 +4317,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4356,22 +4330,22 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "0.6",
-      "sizeee": "1000*2000",
+      "col_0": "0.5",
+      "sizeee": "1250*2500",
       "col_2": "430",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "924,120",
-      "price_nummm": 924120
+      "price_strrr": "918,640",
+      "price_nummm": 918640
     },
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4382,7 +4356,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.6",
       "sizeee": "1220*2440",
@@ -4395,9 +4369,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4408,7 +4382,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.6",
+      "sizeee": "1000*2000",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "924,120",
+      "price_nummm": 924120
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.6",
       "sizeee": "1250*2500",
@@ -4421,9 +4421,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4434,33 +4434,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "0.7",
-      "sizeee": "1000",
-      "col_2": "430",
-      "col_3": "رول",
-      "unittt": "کیلوگرم",
-      "price_strrr": "919,300",
-      "price_nummm": 919300
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.7",
       "sizeee": "1250*2500",
@@ -4473,9 +4447,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4486,7 +4460,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.7",
       "sizeee": "1000*2000",
@@ -4499,9 +4473,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4512,7 +4486,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "0.7",
+      "sizeee": "1000",
+      "col_2": "430",
+      "col_3": "رول",
+      "unittt": "کیلوگرم",
+      "price_strrr": "919,300",
+      "price_nummm": 919300
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "0.8",
       "sizeee": "1000*2000",
@@ -4525,9 +4525,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4538,7 +4538,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "0.8",
       "sizeee": "1250*2500",
@@ -4551,9 +4551,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4564,33 +4564,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1",
-      "sizeee": "1000*2000",
-      "col_2": "430",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "923,840",
-      "price_nummm": 923840
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1",
       "sizeee": "1250*2500",
@@ -4603,9 +4577,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4616,7 +4590,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "1",
+      "sizeee": "1000*2000",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "923,840",
+      "price_nummm": 923840
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "1.2",
       "sizeee": "1250*2500",
@@ -4629,9 +4629,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4642,7 +4642,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.2",
       "sizeee": "1000*2000",
@@ -4655,9 +4655,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4668,33 +4668,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "1.5",
-      "sizeee": "1250*2500",
-      "col_2": "430",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "918,640",
-      "price_nummm": 918640
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "1.5",
       "sizeee": "1000*2000",
@@ -4707,9 +4681,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4720,48 +4694,22 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "2",
-      "sizeee": "1220*2440",
-      "col_2": "430",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "919,020",
-      "price_nummm": 919020
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "2",
+      "col_0": "1.5",
       "sizeee": "1250*2500",
       "col_2": "430",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "928,210",
-      "price_nummm": 928210
+      "price_strrr": "918,640",
+      "price_nummm": 918640
     },
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4772,7 +4720,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1000",
@@ -4785,9 +4733,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4798,7 +4746,33 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
+      },
+      "col_0": "2",
+      "sizeee": "1250*2500",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "928,210",
+      "price_nummm": 928210
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
       },
       "col_0": "2",
       "sizeee": "1000*2000",
@@ -4811,9 +4785,9 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4824,22 +4798,22 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "3",
-      "sizeee": "1500*3000",
+      "col_0": "2",
+      "sizeee": "1220*2440",
       "col_2": "430",
       "col_3": "شیت",
       "unittt": "کیلوگرم",
-      "price_strrr": "942,740",
-      "price_nummm": 942740
+      "price_strrr": "919,020",
+      "price_nummm": 919020
     },
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
@@ -4850,33 +4824,7 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "3",
-      "sizeee": "1000*2000",
-      "col_2": "430",
-      "col_3": "شیت",
-      "unittt": "کیلوگرم",
-      "price_strrr": "940,660",
-      "price_nummm": 940660
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -2.0%",
-      "sizeee": "",
-      "col_2": "",
-      "col_3": "",
-      "unittt": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
       "col_0": "3",
       "sizeee": "1500",
@@ -4889,9 +4837,61 @@
     {
       "group_infooo": {
         "category_nameee": "430",
-        "update_labelll": "امروز"
+        "update_labelll": "|"
       },
-      "col_0": "آخرین بروز رسانی : 1405/9/29 نمودار نوسانات : -1.0%",
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1000*2000",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "940,660",
+      "price_nummm": 940660
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
+      "sizeee": "",
+      "col_2": "",
+      "col_3": "",
+      "unittt": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "3",
+      "sizeee": "1500*3000",
+      "col_2": "430",
+      "col_3": "شیت",
+      "unittt": "کیلوگرم",
+      "price_strrr": "942,740",
+      "price_nummm": 942740
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "430",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/9/30 نمودار نوسانات : +0.0%",
       "sizeee": "",
       "col_2": "",
       "col_3": "",
