@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-سیاه/",
-  "scraped_attt": "2026-12-26T10:56:45.589Z",
+  "scraped_attt": "2026-12-26T11:26:45.835Z",
   "headersss": [
     "سایز",
     "برند",
@@ -307,15 +307,15 @@
       "col_1": "اکسین اهواز",
       "col_2": "فابریک",
       "col_3": "کارخانه",
-      "price_strrr": "169,090",
-      "price_nummm": 169090
+      "price_strrr": "170,000",
+      "price_nummm": 170000
     },
     {
       "group_infooo": {
         "category_nameee": "8",
         "update_labelll": "|"
       },
-      "sizeee": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : -2.3%",
+      "sizeee": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : +0.5%",
       "col_1": "",
       "col_2": "",
       "col_3": "",
@@ -1860,6 +1860,30 @@
     },
     {
       "group_infooo": {
+        "category_nameee": "50",
+        "update_labelll": "|"
+      },
+      "sizeee": "12000*2000",
+      "col_1": "اکسین اهواز",
+      "col_2": "فابریک",
+      "col_3": "کارخانه",
+      "price_strrr": "154,090",
+      "price_nummm": 154090
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "50",
+        "update_labelll": "|"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "col_2": "",
+      "col_3": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
         "category_nameee": "2",
         "update_labelll": "امروز"
       },
@@ -2761,30 +2785,6 @@
     {
       "group_infooo": {
         "category_nameee": "45",
-        "update_labelll": "امروز"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/10/3 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "col_2": "",
-      "col_3": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "50",
-        "update_labelll": "امروز"
-      },
-      "sizeee": "12000*2000",
-      "col_1": "اکسین اهواز",
-      "col_2": "فابریک",
-      "col_3": "کارخانه",
-      "price_strrr": "154,090",
-      "price_nummm": 154090
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "50",
         "update_labelll": "امروز"
       },
       "sizeee": "آخرین بروز رسانی : 1405/10/3 نمودار نوسانات : +0.0%",
