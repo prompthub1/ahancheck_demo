@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/انواع-ورق/ورق-st52/",
-  "scraped_attt": "2026-12-26T22:27:17.044Z",
+  "scraped_attt": "2026-12-26T22:57:04.360Z",
   "headersss": [
     "کارخانه",
     "وضعیت",
@@ -244,30 +244,6 @@
         "update_labelll": "|"
       },
       "col_0": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : -3.0%",
-      "col_1": "",
-      "sizeee": "",
-      "col_3": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "10",
-        "update_labelll": "|"
-      },
-      "col_0": "اکسین اهواز",
-      "col_1": "فابریک",
-      "sizeee": "2000*6000",
-      "col_3": "کارخانه",
-      "price_strrr": "169,090",
-      "price_nummm": 169090
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "10",
-        "update_labelll": "|"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : -3.1%",
       "col_1": "",
       "sizeee": "",
       "col_3": "",
@@ -868,6 +844,30 @@
         "update_labelll": "|"
       },
       "col_0": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : +50.4%",
+      "col_1": "",
+      "sizeee": "",
+      "col_3": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "10",
+        "update_labelll": "امروز"
+      },
+      "col_0": "اکسین اهواز",
+      "col_1": "فابریک",
+      "sizeee": "2000*6000",
+      "col_3": "کارخانه",
+      "price_strrr": "169,090",
+      "price_nummm": 169090
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "10",
+        "update_labelll": "امروز"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/10/5 نمودار نوسانات : -3.1%",
       "col_1": "",
       "sizeee": "",
       "col_3": "",
