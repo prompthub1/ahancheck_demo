@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/%D9%86%D8%A8%D8%B4%DB%8C-%D9%88-%D9%86%D8%A7%D9%88%D8%AF%D8%A7%D9%86%DB%8C/%D9%88%D8%A7%D9%84-%D9%BE%D8%B3%D8%AA/",
-  "scraped_attt": "2026-12-29T08:56:40.153Z",
+  "scraped_attt": "2026-12-29T09:27:00.440Z",
   "headersss": [
     "بال",
     "ضخامت",
@@ -9,6 +9,50 @@
     "قیمت (تومان)"
   ],
   "dataaa": [
+    {
+      "group_infooo": {
+        "category_nameee": "2",
+        "update_labelll": "|"
+      },
+      "col_0": "7",
+      "col_1": "2",
+      "sizeee": "10*20",
+      "price_strrr": "175,190",
+      "price_nummm": 175190
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "2",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/10/8 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "sizeee": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "2",
+        "update_labelll": "|"
+      },
+      "col_0": "7",
+      "col_1": "2",
+      "sizeee": "15*20",
+      "price_strrr": "200,520",
+      "price_nummm": 200520
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "2",
+        "update_labelll": "|"
+      },
+      "col_0": "آخرین بروز رسانی : 1405/10/8 نمودار نوسانات : +0.0%",
+      "col_1": "",
+      "sizeee": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
     {
       "group_infooo": {
         "category_nameee": "2",
@@ -129,50 +173,6 @@
       "sizeee": "10*30",
       "price_strrr": "265,860",
       "price_nummm": 265860
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "2",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/10/7 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "sizeee": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "2",
-        "update_labelll": "امروز"
-      },
-      "col_0": "7",
-      "col_1": "2",
-      "sizeee": "10*20",
-      "price_strrr": "175,190",
-      "price_nummm": 175190
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "2",
-        "update_labelll": "امروز"
-      },
-      "col_0": "آخرین بروز رسانی : 1405/10/7 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "sizeee": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "2",
-        "update_labelll": "امروز"
-      },
-      "col_0": "7",
-      "col_1": "2",
-      "sizeee": "15*20",
-      "price_strrr": "200,520",
-      "price_nummm": 200520
     },
     {
       "group_infooo": {
