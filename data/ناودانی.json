@@ -1,7 +1,7 @@
 {
   "source": "ahanonline.com",
   "urlll": "https://ahanonline.com/product-category/%D9%86%D8%A8%D8%B4%DB%8C-%D9%88-%D9%86%D8%A7%D9%88%D8%AF%D8%A7%D9%86%DB%8C/%D9%86%D8%A7%D9%88%D8%AF%D8%A7%D9%86%DB%8C/",
-  "scraped_attt": "2026-12-30T21:57:57.964Z",
+  "scraped_attt": "2026-12-30T22:26:33.381Z",
   "headersss": [
     "سایز",
     "حالت",
@@ -10,30 +10,6 @@
     "قیمت (تومان)"
   ],
   "dataaa": [
-    {
-      "group_infooo": {
-        "category_nameee": "اروپا",
-        "update_labelll": "|"
-      },
-      "sizeee": "30",
-      "col_1": "12 متری",
-      "unittt": "کیلوگرم",
-      "col_3": "-",
-      "price_strrr": "300,010",
-      "price_nummm": 300010
-    },
-    {
-      "group_infooo": {
-        "category_nameee": "اروپا",
-        "update_labelll": "|"
-      },
-      "sizeee": "آخرین بروز رسانی : 1405/10/9 نمودار نوسانات : +0.0%",
-      "col_1": "",
-      "unittt": "",
-      "col_3": "",
-      "price_strrr": "",
-      "price_nummm": null
-    },
     {
       "group_infooo": {
         "category_nameee": "ناب تبریز",
@@ -916,6 +892,30 @@
         "update_labelll": "امروز"
       },
       "sizeee": "آخرین بروز رسانی : 1405/10/9 نمودار نوسانات : +4.8%",
+      "col_1": "",
+      "unittt": "",
+      "col_3": "",
+      "price_strrr": "",
+      "price_nummm": null
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "اروپا",
+        "update_labelll": "امروز"
+      },
+      "sizeee": "30",
+      "col_1": "12 متری",
+      "unittt": "کیلوگرم",
+      "col_3": "-",
+      "price_strrr": "300,010",
+      "price_nummm": 300010
+    },
+    {
+      "group_infooo": {
+        "category_nameee": "اروپا",
+        "update_labelll": "امروز"
+      },
+      "sizeee": "آخرین بروز رسانی : 1405/10/9 نمودار نوسانات : +0.0%",
       "col_1": "",
       "unittt": "",
       "col_3": "",
